@@ -18,7 +18,7 @@ practice cache, no hardcoded solutions, no network, no dependencies beyond
 Node's built-in `fs` and `path`.
 
 ## Measured results (kit grade-local, commit `dcba69a`, clean tree — score and
-determinism re-confirmed identical on the final commit `4c87a62`)
+determinism re-confirmed identical on commit `4c87a62`; `main.ts` byte-identical in the final commit)
 
 | Metric | Value |
 |---|---|
