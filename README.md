@@ -17,7 +17,8 @@ over 3 conjugation axes, node-budgeted — never clock-cutoff), and writes
 practice cache, no hardcoded solutions, no network, no dependencies beyond
 Node's built-in `fs` and `path`.
 
-## Measured results (kit grade-local, commit `dcba69a`, clean tree)
+## Measured results (kit grade-local, commit `dcba69a`, clean tree — score and
+determinism re-confirmed identical on the final commit `4c87a62`)
 
 | Metric | Value |
 |---|---|
@@ -26,7 +27,7 @@ Node's built-in `fs` and `path`.
 | Moves | [16, 21, 16, 20, 19, 20, 20, 19, 20, 19] — 10/10 solved |
 | House baseline two-phase 1.0.0 (graded, same kit) | 564,967 — this solver beats it by **+123,604** |
 | `main.ts` size | **9,007 B** |
-| Wall (grade-local, process driver, node 24) | 38,645 ms / 37,545 ms (budget 60,000 ms) |
+| Wall (grade-local, process driver, node 24) | ≈ 38 s per run — 38,645 / 37,545 ms on `dcba69a`, 38,085 / 38,020 ms re-run on `4c87a62` (budget 60,000 ms) |
 | Determinism | l1 reproduced **TRUE** (2 runs byte-identical) |
 
 ## Honest showcase note
